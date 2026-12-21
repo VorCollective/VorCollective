@@ -1,95 +1,39 @@
 # Benson Lemungat
 
-Data Scientist | Nairobi, Kenya
 
-## Professional Profile
 
-Data Scientist with strong foundational expertise in machine learning, statistical analysis, and data visualization. Passionate about leveraging data-driven approaches to solve complex problems and deliver meaningful insights. Proven ability to develop end-to-end data solutions through academic projects and self-directed learning.
+**Data analyst | Python · SQL · Tableau**
 
-## Technical Expertise
 
-**Data Science & Machine Learning**
-- Predictive Modeling (Classification, Regression, Clustering)
-- Statistical Analysis and Hypothesis Testing
-- Machine Learning Algorithms and Evaluation
-- Feature Engineering and Selection
-- Model Optimization and Validation
 
-**Data Analysis & Visualization**
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Preprocessing
-- Data Visualization (Matplotlib, Seaborn, Power BI)
-- Statistical Inference
-- Trend Analysis and Pattern Recognition
+I use data analysis and machine learning to explore real-world questions, build forecasts and communicate findings clearly.
 
-**Technical Tools**
-- Python (Pandas, NumPy, Scikit-learn, TensorFlow)
-- SQL and Database Querying
-- Data Visualization Tools
-- Jupyter Notebooks
-- Git Version Control
 
-## Project Portfolio
 
-My repositories showcase practical applications of data science concepts including:
+## Selected projects
 
-**Machine Learning Projects**
-- Development and evaluation of predictive models
-- Implementation of various algorithms for classification and regression tasks
-- Hyperparameter tuning and model optimization
 
-**Data Analysis Projects**
-- Comprehensive exploratory data analysis
-- Data cleaning and preprocessing pipelines
-- Insightful visualization and reporting
 
-**Data Visualization**
-- Interactive dashboards and reports
-- Clear communication of data insights
-- Business intelligence solutions
+- **[Exoplanet discovery analysis](https://github.com/VorCollective/ExoplanetDiscoveryTimeline-Tableau-)** — A Tableau project exploring an exoplanet catalog snapshot, with a cleaned dataset and links to the interactive dashboard and project write-up. [Tableau dashboard](https://public.tableau.com/app/profile/benson.lemungat8781/viz/ExoplanetAnalysisVisualization/Dashboard)
+- 
+- **[EEG neurofeedback prototype](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform)** — An experimental Streamlit app for EEG file analysis and optional Lab Streaming Layer input, with model-generated state labels and general study-break recommendations. This is a prototype, not a validated health or learning-outcome tool.
+- 
+- **[Air-quality forecasting](https://github.com/VorCollective/AirQuality-Time-Series-)** — A notebook-based comparison of ARIMA and SARIMAX forecasts for daily PM2.5 using Beijing multi-station air-quality data.
+- 
 
-## Technical Skills
 
-**Programming & Databases**
-- Python
-- SQL
-- Data Structures
+## Tools
 
-**Machine Learning**
-- Supervised Learning (Linear Regression, Logistic Regression, Decision Trees, Random Forests)
-- Unsupervised Learning (Clustering, Dimensionality Reduction)
-- Model Evaluation Metrics
-- Cross-validation Techniques
 
-**Data Tools**
-- Pandas for Data Manipulation
-- NumPy for Numerical Computing
-- Matplotlib & Seaborn for Visualization
-- Scikit-learn for Machine Learning
-- Power BI for Business Intelligence
 
-## Education
+Python · pandas · NumPy · scikit-learn · TensorFlow · SQL · Tableau · Excel / Power Query
 
-**Zindua School**, Nairobi
-- Comprehensive Data Science Program
-- Focused on practical, project-based learning
 
-## Professional Development
 
-Continuously expanding my expertise through:
-- Advanced machine learning techniques
-- Real-world project applications
-- Latest industry tools and methodologies
-- Open-source contributions and collaborations
+## Contact
 
-## Languages
 
-- English (Professional Proficiency)
-- Swahili (Native)
 
-## Let's Connect
+[LinkedIn](https://www.linkedin.com/in/bensonlemungat) · [All repositories](https://github.com/VorCollective?tab=repositories)
 
-I am actively seeking opportunities to apply my data science skills in professional settings and welcome collaborations on interesting projects. Feel free to explore my repositories and reach out to discuss data science, potential opportunities, or knowledge sharing.
 
----
-*Based in Nairobi, Kenya*
